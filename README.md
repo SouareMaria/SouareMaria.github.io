@@ -43,5 +43,5 @@ Présenter mes réalisations pratiques en Analyse de Données et Business Intell
 
 📫 Contact
 
-• LinkedIn : linkedin.com
+• LinkedIn : https://www.linkedin.com/in/mariame-souare/
 • Email : swaray.kmariame@gmail.com
